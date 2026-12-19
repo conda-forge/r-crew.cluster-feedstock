@@ -3,7 +3,7 @@
 
 package:
   name: r-crew.cluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1df8ac3a5e6b3af174d142848def839623b9958272edc9ac70b0c4e520f530cd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
